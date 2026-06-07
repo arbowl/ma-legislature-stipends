@@ -14,22 +14,22 @@
         "amount": 82046,
         "provenance": [
           {
-            "source_id": "MGL_ART_CXVIII",
-            "label": "Mass. Const. amend. Art. CXVIII (legislator base salary)",
-            "kind": "STATUTE",
-            "url": "https://malegislature.gov/Laws/Constitution#amendmentArticleCXVIII"
-          },
-          {
             "source_id": "BASE_SALARY_9B",
             "label": "Manual 9B(g) biennial adjustment factors (2019, 2021, 2023, 2025)",
             "kind": "MANUAL_OVERRIDE",
             "url": "https://www.masslive.com/boston/2025/01/gov-maura-healey-orders-11-pay-raise-for-mass-lawmakers-in-2025.html",
             "details": [
-              "https://franklinobserver.town.news/g/franklin-town-ma/n/137414/healey-other-state-officers-line-20-raises",
-              "https://www.masslive.com/boston/2025/01/gov-maura-healey-orders-11-pay-raise-for-mass-lawmakers-in-2025.html",
               "https://www.heraldnews.com/story/news/state/2021/01/02/massachusetts-lawmakers-eligible-6-46-percent-pay-raise-2021-baker-state-representatives-senators/4111890001/",
-              "https://www.cbsnews.com/boston/news/massachusetts-lawmakers-governor-charlie-baker-pay-raises/"
+              "https://www.masslive.com/boston/2025/01/gov-maura-healey-orders-11-pay-raise-for-mass-lawmakers-in-2025.html",
+              "https://www.cbsnews.com/boston/news/massachusetts-lawmakers-governor-charlie-baker-pay-raises/",
+              "https://franklinobserver.town.news/g/franklin-town-ma/n/137414/healey-other-state-officers-line-20-raises"
             ]
+          },
+          {
+            "source_id": "MGL_ART_CXVIII",
+            "label": "Mass. Const. amend. Art. CXVIII (legislator base salary)",
+            "kind": "STATUTE",
+            "url": "https://malegislature.gov/Laws/Constitution#amendmentArticleCXVIII"
           }
         ],
         "details": {
@@ -41,16 +41,6 @@
         "label": "Stipends (Section 9B)",
         "amount": 22431,
         "provenance": [
-          {
-            "source_id": "HOUSE_MINORITY_APPOINTMENT_LETTER",
-            "label": "Committee appointments by Bradley Jones for 2025",
-            "kind": "DATA_FILE",
-            "url": "https://files.engineers.org/file/HouseRepublicanCommitteeAssignments.pdf",
-            "details": [
-              "Kelly Pease: Assistant Ranking Minority Member on the House Committee on Ways and Means",
-              "Joseph McKenna: Assistant Ranking Minority Member on the House Committee on Ways and Means"
-            ]
-          },
           {
             "source_id": "MGL_3_9B",
             "label": "Mass. Gen. Laws c.3 S9B",
@@ -64,6 +54,16 @@
             "url": "https://massachusettsalmanac.com/perks-n-pay/",
             "details": [
               "Data calculated via delta from base value to Almanac reported current value"
+            ]
+          },
+          {
+            "source_id": "HOUSE_MINORITY_APPOINTMENT_LETTER",
+            "label": "Committee appointments by Bradley Jones for 2025",
+            "kind": "DATA_FILE",
+            "url": "https://files.engineers.org/file/HouseRepublicanCommitteeAssignments.pdf",
+            "details": [
+              "Kelly Pease: Assistant Ranking Minority Member on the House Committee on Ways and Means",
+              "Joseph McKenna: Assistant Ranking Minority Member on the House Committee on Ways and Means"
             ]
           }
         ],
@@ -80,16 +80,6 @@
               "reason": "Tier StipendTierCode.TIER_15K base $15,000 adjusted by factor 1.4954",
               "provenance": [
                 {
-                  "source_id": "HOUSE_MINORITY_APPOINTMENT_LETTER",
-                  "label": "Committee appointments by Bradley Jones for 2025",
-                  "kind": "DATA_FILE",
-                  "url": "https://files.engineers.org/file/HouseRepublicanCommitteeAssignments.pdf",
-                  "details": [
-                    "Kelly Pease: Assistant Ranking Minority Member on the House Committee on Ways and Means",
-                    "Joseph McKenna: Assistant Ranking Minority Member on the House Committee on Ways and Means"
-                  ]
-                },
-                {
                   "source_id": "MGL_3_9B",
                   "label": "Mass. Gen. Laws c.3 S9B",
                   "kind": "STATUTE",
@@ -102,6 +92,16 @@
                   "url": "https://massachusettsalmanac.com/perks-n-pay/",
                   "details": [
                     "Data calculated via delta from base value to Almanac reported current value"
+                  ]
+                },
+                {
+                  "source_id": "HOUSE_MINORITY_APPOINTMENT_LETTER",
+                  "label": "Committee appointments by Bradley Jones for 2025",
+                  "kind": "DATA_FILE",
+                  "url": "https://files.engineers.org/file/HouseRepublicanCommitteeAssignments.pdf",
+                  "details": [
+                    "Kelly Pease: Assistant Ranking Minority Member on the House Committee on Ways and Means",
+                    "Joseph McKenna: Assistant Ranking Minority Member on the House Committee on Ways and Means"
                   ]
                 }
               ]
@@ -116,6 +116,15 @@
         "label": "Travel (Section 9C)",
         "amount": 29908,
         "provenance": [
+          {
+            "source_id": "STIPEND_9B",
+            "label": "Manual stipend adjustment from Massachusetts Almanac",
+            "kind": "CALCULATION",
+            "url": "https://massachusettsalmanac.com/perks-n-pay/",
+            "details": [
+              "Data calculated via delta from base value to Almanac reported current value"
+            ]
+          },
           {
             "source_id": "MGL_3_9C",
             "label": "Mass. Gen. Laws c.3 S9C",

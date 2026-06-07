@@ -3,7 +3,7 @@
   "session_label": "2025-2026",
   "start_year": 2025,
   "end_year": 2026,
-  "generated_at": "2025-12-23T03:33:43.888758Z",
+  "generated_at": "2026-06-07T16:25:51.056695Z",
   "members": [
     {
       "member_id": "MJB0",
@@ -2210,15 +2210,15 @@
         "total_compensation": 111954,
         "average_compensation": 111954.0
       },
-      "R": {
-        "count": 30,
-        "total_compensation": 4113797,
-        "average_compensation": 137126.56666666668
-      },
       "D": {
         "count": 167,
         "total_compensation": 22260750,
         "average_compensation": 133297.90419161678
+      },
+      "R": {
+        "count": 30,
+        "total_compensation": 4113797,
+        "average_compensation": 137126.56666666668
       }
     },
     "stipend_distribution": {
@@ -2302,7 +2302,7 @@
     "catalog_errors": 0,
     "catalog_warnings": 1,
     "session_errors": 0,
-    "session_warnings": 46,
+    "session_warnings": 47,
     "distance_errors": 0,
     "distance_warnings": 13,
     "all_issues": [
@@ -2469,6 +2469,16 @@
             "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
             "SENATE_MAJORITY_ASSISTANT_FLOOR_LEADER"
           ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "STIPEND_REJECTED",
+        "message": "Senate Ranking Minority roles compensated at discretion of the Minority Leader.",
+        "context": {
+          "member_id": "KAD0",
+          "session_id": "2025-2026",
+          "source": ""
         }
       },
       {
@@ -2714,7 +2724,7 @@
       {
         "level": "WARNING",
         "code": "STIPEND_REJECTED",
-        "message": "Patrick O'Connor is eligible for a stipend-bearing role that they voluntarily declined.",
+        "message": "Senate Ranking Minority roles compensated at discretion of the Minority Leader.",
         "context": {
           "member_id": "PMO",
           "session_id": "2025-2026",

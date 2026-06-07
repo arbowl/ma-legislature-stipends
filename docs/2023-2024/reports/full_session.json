@@ -1,0 +1,2886 @@
+{
+  "session_id": "2023-2024",
+  "session_label": "2023-2024",
+  "start_year": 2023,
+  "end_year": 2024,
+  "generated_at": "2026-04-01T02:18:53.654744Z",
+  "members": [
+    {
+      "member_id": "MJB0",
+      "name": "Michael Barrett",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 88699,
+      "travel_9c": 20469,
+      "total": 182825,
+      "distance_miles": 15.922
+    },
+    {
+      "member_id": "MDB0",
+      "name": "Michael Brady",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 20.985
+    },
+    {
+      "member_id": "WNB0",
+      "name": "William Brownsberger",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 88699,
+      "travel_9c": 20469,
+      "total": 182825,
+      "distance_miles": 5.212
+    },
+    {
+      "member_id": "N_C0",
+      "name": "Nick Collins",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 48034,
+      "travel_9c": 20469,
+      "total": 142160,
+      "distance_miles": 3.287
+    },
+    {
+      "member_id": "JMC0",
+      "name": "Joanne Comerford",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 27292,
+      "total": 141887,
+      "distance_miles": 68.724
+    },
+    {
+      "member_id": "CSC0",
+      "name": "Cynthia Creem",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 88972,
+      "travel_9c": 20469,
+      "total": 183098,
+      "distance_miles": 8.232
+    },
+    {
+      "member_id": "BPC0",
+      "name": "Brendan Crighton",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 61407,
+      "travel_9c": 20469,
+      "total": 155533,
+      "distance_miles": 10.048
+    },
+    {
+      "member_id": "JJC0",
+      "name": "John Cronin",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 27292,
+      "total": 128514,
+      "distance_miles": 37.096
+    },
+    {
+      "member_id": "JAC0",
+      "name": "Julian Cyr",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 68230,
+      "travel_9c": 27292,
+      "total": 169179,
+      "distance_miles": 70.579
+    },
+    {
+      "member_id": "SND0",
+      "name": "Sal DiDomenico",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 88699,
+      "travel_9c": 20469,
+      "total": 182825,
+      "distance_miles": 1.52
+    },
+    {
+      "member_id": "PJD0",
+      "name": "Peter Durant",
+      "chamber": "senate",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 47761,
+      "travel_9c": 27292,
+      "total": 148710,
+      "distance_miles": 49.38
+    },
+    {
+      "member_id": "LME0",
+      "name": "Lydia Edwards",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 0.482
+    },
+    {
+      "member_id": "JBE0",
+      "name": "James Eldridge",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 48034,
+      "travel_9c": 20469,
+      "total": 142160,
+      "distance_miles": 21.476
+    },
+    {
+      "member_id": "RCF0",
+      "name": "Ryan Fattman",
+      "chamber": "senate",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 47761,
+      "travel_9c": 27292,
+      "total": 148710,
+      "distance_miles": 48.004
+    },
+    {
+      "member_id": "PRF0",
+      "name": "Paul Feeney",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 48034,
+      "travel_9c": 20469,
+      "total": 142160,
+      "distance_miles": 22.249
+    },
+    {
+      "member_id": "BRF0",
+      "name": "Barry Finegold",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 48034,
+      "travel_9c": 20469,
+      "total": 142160,
+      "distance_miles": 23.823
+    },
+    {
+      "member_id": "CFF0",
+      "name": "Cindy Friedman",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 81876,
+      "travel_9c": 20469,
+      "total": 176002,
+      "distance_miles": 11.651
+    },
+    {
+      "member_id": "A_G1",
+      "name": "Adam Gomez",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 27292,
+      "total": 128514,
+      "distance_miles": 77.529
+    },
+    {
+      "member_id": "PDJ0",
+      "name": "Patricia Jehlen",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 4.861
+    },
+    {
+      "member_id": "JFK0",
+      "name": "John Keenan",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 11.974
+    },
+    {
+      "member_id": "EJK0",
+      "name": "Edward Kennedy",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 48034,
+      "travel_9c": 20469,
+      "total": 142160,
+      "distance_miles": 29.122
+    },
+    {
+      "member_id": "RKK0",
+      "name": "Robyn Kennedy",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 32.981
+    },
+    {
+      "member_id": "jml0",
+      "name": "Jason Lewis",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 61407,
+      "travel_9c": 20469,
+      "total": 155533,
+      "distance_miles": 9.113
+    },
+    {
+      "member_id": "JBL0",
+      "name": "Joan Lovely",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 88699,
+      "travel_9c": 20469,
+      "total": 182825,
+      "distance_miles": 13.933
+    },
+    {
+      "member_id": "PWM0",
+      "name": "Paul Mark",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 27292,
+      "total": 128514,
+      "distance_miles": 100.828
+    },
+    {
+      "member_id": "L%20M0",
+      "name": "Liz Miranda",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 5.07
+    },
+    {
+      "member_id": "MCM0",
+      "name": "Mark Montigny",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 61407,
+      "travel_9c": 27292,
+      "total": 162356,
+      "distance_miles": 50.242
+    },
+    {
+      "member_id": "MOM0",
+      "name": "Michael Moore",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 33.332
+    },
+    {
+      "member_id": "SLM0",
+      "name": "Susan Moran",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 48034,
+      "travel_9c": 20469,
+      "total": 142160,
+      "distance_miles": 36.731
+    },
+    {
+      "member_id": "PMO",
+      "name": "Patrick O'Connor",
+      "chamber": "senate",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 88699,
+      "travel_9c": 20469,
+      "total": 182825,
+      "distance_miles": 20.164
+    },
+    {
+      "member_id": "JRO0",
+      "name": "Jacob Oliveira",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 27292,
+      "total": 128514,
+      "distance_miles": 68.001
+    },
+    {
+      "member_id": "MRP0",
+      "name": "Marc Pacheco",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 61407,
+      "travel_9c": 20469,
+      "total": 155533,
+      "distance_miles": 36.722
+    },
+    {
+      "member_id": "PMP0",
+      "name": "Pavel Payano",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 26.55
+    },
+    {
+      "member_id": "RLR0",
+      "name": "Rebecca Rausch",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 19.803
+    },
+    {
+      "member_id": "MJR0",
+      "name": "Michael Rodrigues",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 95795,
+      "travel_9c": 27292,
+      "total": 196744,
+      "distance_miles": 46.137
+    },
+    {
+      "member_id": "MFR0",
+      "name": "Michael Rush",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 68230,
+      "travel_9c": 20469,
+      "total": 162356,
+      "distance_miles": 12.608
+    },
+    {
+      "member_id": "KES0",
+      "name": "Karen Spilka",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 109168,
+      "travel_9c": 20469,
+      "total": 203294,
+      "distance_miles": 24.017
+    },
+    {
+      "member_id": "BET0",
+      "name": "Bruce Tarr",
+      "chamber": "senate",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 81876,
+      "travel_9c": 20469,
+      "total": 176002,
+      "distance_miles": 25.488
+    },
+    {
+      "member_id": "JET0",
+      "name": "James Timilty",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 27565,
+      "travel_9c": 20469,
+      "total": 121691,
+      "distance_miles": 17.694
+    },
+    {
+      "member_id": "JCV0",
+      "name": "John Velis",
+      "chamber": "senate",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 27292,
+      "total": 141887,
+      "distance_miles": 87.672
+    },
+    {
+      "member_id": "J_A1",
+      "name": "James Arciero",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 24.691
+    },
+    {
+      "member_id": "JCD1",
+      "name": "James Arena-DeRosa",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 23.287
+    },
+    {
+      "member_id": "JBA1",
+      "name": "Jennifer Balinsky Armini",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 13.153
+    },
+    {
+      "member_id": "SBA1",
+      "name": "Shirley Arriaga",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 77.84
+    },
+    {
+      "member_id": "BMA1",
+      "name": "Brian Ashe",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 69.461
+    },
+    {
+      "member_id": "BJA1",
+      "name": "Bruce Ayers",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 8.805
+    },
+    {
+      "member_id": "RBB0",
+      "name": "Ruth Balser",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 6.81
+    },
+    {
+      "member_id": "CPB2",
+      "name": "Christine Barber",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 3.734
+    },
+    {
+      "member_id": "J_B0",
+      "name": "John Barrett",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 107.448
+    },
+    {
+      "member_id": "FJB0",
+      "name": "Jay Barrows",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 47761,
+      "travel_9c": 20469,
+      "total": 141887,
+      "distance_miles": 24.273
+    },
+    {
+      "member_id": "DRB0",
+      "name": "Donald Berthiaume",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 55.272
+    },
+    {
+      "member_id": "D_B1",
+      "name": "David Biele",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 1.855
+    },
+    {
+      "member_id": "NMB1",
+      "name": "Natalie Blais",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 85.96
+    },
+    {
+      "member_id": "NAG1",
+      "name": "Nicholas Boldyga",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 94.783
+    },
+    {
+      "member_id": "AFC0",
+      "name": "Antonio F.D. Cabral",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 27292,
+      "total": 141887,
+      "distance_miles": 50.947
+    },
+    {
+      "member_id": "DFC1",
+      "name": "Daniel Cahill",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 10.411
+    },
+    {
+      "member_id": "P_C0",
+      "name": "Peter Capano",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 8.39
+    },
+    {
+      "member_id": "DRC0",
+      "name": "Daniel Carey",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 76.651
+    },
+    {
+      "member_id": "GJC0",
+      "name": "Gerard Cassidy",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 21.765
+    },
+    {
+      "member_id": "S_C1",
+      "name": "Simon Cataldo",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 19.327
+    },
+    {
+      "member_id": "T_C1",
+      "name": "Tackey Chan",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 7.715
+    },
+    {
+      "member_id": "M_C2",
+      "name": "Michelle Ciccolo",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 8.979
+    },
+    {
+      "member_id": "M_C1",
+      "name": "Mike Connolly",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 1.584
+    },
+    {
+      "member_id": "R_C1",
+      "name": "Rob Consalvo",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 7.571
+    },
+    {
+      "member_id": "M_C3",
+      "name": "Manny Cruz",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 13.501
+    },
+    {
+      "member_id": "MJC1",
+      "name": "Mark Cusack",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 12.173
+    },
+    {
+      "member_id": "DFD1",
+      "name": "David DeCoste",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 19.659
+    },
+    {
+      "member_id": "ALD0",
+      "name": "Angelo D'Emilia",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 28.562
+    },
+    {
+      "member_id": "MSD1",
+      "name": "Michael Day",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 7.934
+    },
+    {
+      "member_id": "MCD1",
+      "name": "Marjorie Decker",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 3.046
+    },
+    {
+      "member_id": "KAD1",
+      "name": "Kip Diggs",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 27292,
+      "total": 108045,
+      "distance_miles": 61.262
+    },
+    {
+      "member_id": "CAD0",
+      "name": "Carol Doherty",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 27.867
+    },
+    {
+      "member_id": "M_D2",
+      "name": "Mindy Domb",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 73.578
+    },
+    {
+      "member_id": "K_D1",
+      "name": "Kate Donaghue",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 27.256
+    },
+    {
+      "member_id": "DMD1",
+      "name": "Daniel Donahue",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 37.508
+    },
+    {
+      "member_id": "PJD1",
+      "name": "Paul Donato",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 5.036
+    },
+    {
+      "member_id": "WJD0",
+      "name": "William Driscoll",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 10.627
+    },
+    {
+      "member_id": "MMD1",
+      "name": "Michelle DuBois",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 19.262
+    },
+    {
+      "member_id": "PAD1",
+      "name": "Patricia Duffy",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 81.121
+    },
+    {
+      "member_id": "RME1",
+      "name": "Rodney Elliott",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 25.211
+    },
+    {
+      "member_id": "TFB1",
+      "name": "Tricia Farley-Bouvier",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 112.281
+    },
+    {
+      "member_id": "KNF1",
+      "name": "Kimberly Ferguson",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 47761,
+      "travel_9c": 27292,
+      "total": 148710,
+      "distance_miles": 42.526
+    },
+    {
+      "member_id": "DAF0",
+      "name": "Dylan Fernandes",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 70.579
+    },
+    {
+      "member_id": "A_F0",
+      "name": "Ann-Margaret Ferrante",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 23.556
+    },
+    {
+      "member_id": "MJF1",
+      "name": "Michael Finn",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 27292,
+      "total": 141887,
+      "distance_miles": 83.853
+    },
+    {
+      "member_id": "CAF1",
+      "name": "Carole Fiola",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 41.893
+    },
+    {
+      "member_id": "CRF0",
+      "name": "Christopher Richard Flanagan",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 63.389
+    },
+    {
+      "member_id": "BFO0",
+      "name": "Brandy Fluker Oakley",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 5.867
+    },
+    {
+      "member_id": "PKF1",
+      "name": "Paul Frost",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 47761,
+      "travel_9c": 20469,
+      "total": 141887,
+      "distance_miles": 42.057
+    },
+    {
+      "member_id": "WCG1",
+      "name": "William Galvin",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 13.671
+    },
+    {
+      "member_id": "S_G1",
+      "name": "Sean Garballey",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 6.353
+    },
+    {
+      "member_id": "JAG2",
+      "name": "Judith Garcia",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 3.3
+    },
+    {
+      "member_id": "DCG0",
+      "name": "Denise Garlick",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 12.958
+    },
+    {
+      "member_id": "CMG1",
+      "name": "Colleen Garry",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 26.174
+    },
+    {
+      "member_id": "CLG0",
+      "name": "Carmine Lawrence Gentile",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 16.078
+    },
+    {
+      "member_id": "JAG0",
+      "name": "Jessica Ann Giannino",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 5.537
+    },
+    {
+      "member_id": "SWG0",
+      "name": "Susan Williams Gifford",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 47761,
+      "travel_9c": 20469,
+      "total": 141887,
+      "distance_miles": 39.512
+    },
+    {
+      "member_id": "C_G1",
+      "name": "Carlos González",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 79.575
+    },
+    {
+      "member_id": "KIG1",
+      "name": "Kenneth Gordon",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 13.174
+    },
+    {
+      "member_id": "DWG1",
+      "name": "Danielle Gregoire",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 25.741
+    },
+    {
+      "member_id": "PAH0",
+      "name": "Patricia Haddad",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 39.545
+    },
+    {
+      "member_id": "RMH1",
+      "name": "Richard Haggerty",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 10.831
+    },
+    {
+      "member_id": "RMH2",
+      "name": "Ryan Hamilton",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 27.793
+    },
+    {
+      "member_id": "JKH1",
+      "name": "James Hawkins",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 31.601
+    },
+    {
+      "member_id": "C_H1",
+      "name": "Christopher Hendricks",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 49.22
+    },
+    {
+      "member_id": "N_H1",
+      "name": "Natalie Higgins",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 38.047
+    },
+    {
+      "member_id": "K_H1",
+      "name": "Kate Hogan",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 68230,
+      "travel_9c": 20469,
+      "total": 162356,
+      "distance_miles": 25.099
+    },
+    {
+      "member_id": "REH1",
+      "name": "Russell Holmes",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 5.411
+    },
+    {
+      "member_id": "KGH1",
+      "name": "Kevin Honan",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 4.239
+    },
+    {
+      "member_id": "V_H1",
+      "name": "Vanna Howard",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 22.318
+    },
+    {
+      "member_id": "SSH1",
+      "name": "Steven Howitt",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 36.678
+    },
+    {
+      "member_id": "djh1",
+      "name": "Daniel Hunt",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 4.076
+    },
+    {
+      "member_id": "BHJ0",
+      "name": "Bradley Jones",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 81876,
+      "travel_9c": 20469,
+      "total": 176002,
+      "distance_miles": 14.727
+    },
+    {
+      "member_id": "HEK1",
+      "name": "Hannah Kane",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 33.747
+    },
+    {
+      "member_id": "K_K2",
+      "name": "Kristin Kassner",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 24.808
+    },
+    {
+      "member_id": "PJK0",
+      "name": "Patrick Joseph Kearney",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 21.465
+    },
+    {
+      "member_id": "MSK1",
+      "name": "Mary Keefe",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 37.213
+    },
+    {
+      "member_id": "SPK1",
+      "name": "Sally Kerans",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 17.506
+    },
+    {
+      "member_id": "K_K0",
+      "name": "Kay Khan",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 7.823
+    },
+    {
+      "member_id": "M_K1",
+      "name": "Meghan Kilcoyne",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 34.959
+    },
+    {
+      "member_id": "MPK1",
+      "name": "Michael Kushmerek",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 27292,
+      "total": 108045,
+      "distance_miles": 41.573
+    },
+    {
+      "member_id": "KPL1",
+      "name": "Kathleen LaNatra",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 29.462
+    },
+    {
+      "member_id": "JJL0",
+      "name": "John Lawn",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 6.95
+    },
+    {
+      "member_id": "DHL0",
+      "name": "David Henry Argosky LeBoeuf",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 42.614
+    },
+    {
+      "member_id": "JPL0",
+      "name": "Jack Patrick Lewis",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 22.462
+    },
+    {
+      "member_id": "DPL0",
+      "name": "David Paul Linsky",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 15.674
+    },
+    {
+      "member_id": "KLG1",
+      "name": "Kate Lipper-Garabedian",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 8.326
+    },
+    {
+      "member_id": "J_L1",
+      "name": "Jay Livingstone",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 0.994
+    },
+    {
+      "member_id": "MTL1",
+      "name": "Marc Lombardo",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 17.569
+    },
+    {
+      "member_id": "WFM1",
+      "name": "William MacGregor",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 6.704
+    },
+    {
+      "member_id": "ACM1",
+      "name": "Adrian Madaro",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 2.129
+    },
+    {
+      "member_id": "JJM2",
+      "name": "John Mahoney",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 40.034
+    },
+    {
+      "member_id": "R_M1",
+      "name": "Ronald Mariano",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 109168,
+      "travel_9c": 20469,
+      "total": 203294,
+      "distance_miles": 9.029
+    },
+    {
+      "member_id": "CMM1",
+      "name": "Christopher Markey",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 50.844
+    },
+    {
+      "member_id": "JJM1",
+      "name": "John Marsi",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 50.575
+    },
+    {
+      "member_id": "JWM0",
+      "name": "Joseph McGonagle",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 3.454
+    },
+    {
+      "member_id": "JDM1",
+      "name": "Joseph McKenna",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 41.188
+    },
+    {
+      "member_id": "P_M1",
+      "name": "Paul McMurtry",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 11.618
+    },
+    {
+      "member_id": "RAM1",
+      "name": "Rita Mendes",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 18.937
+    },
+    {
+      "member_id": "J_M1",
+      "name": "Joan Meschino",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 13.72
+    },
+    {
+      "member_id": "AMM1",
+      "name": "Aaron Michlewitz",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 88699,
+      "travel_9c": 20469,
+      "total": 182825,
+      "distance_miles": 0.43
+    },
+    {
+      "member_id": "R_M0",
+      "name": "Rady Mom",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 23.62
+    },
+    {
+      "member_id": "S_M1",
+      "name": "Samantha Montaño",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 3.894
+    },
+    {
+      "member_id": "FAM1",
+      "name": "Frank Moran",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 47761,
+      "travel_9c": 20469,
+      "total": 141887,
+      "distance_miles": 23.588
+    },
+    {
+      "member_id": "JFM0",
+      "name": "John Francis Moran",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 1.727
+    },
+    {
+      "member_id": "MJM1",
+      "name": "Michael Moran",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 81876,
+      "travel_9c": 20469,
+      "total": 176002,
+      "distance_miles": 2.521
+    },
+    {
+      "member_id": "DKM0",
+      "name": "David Muradian",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 31.582
+    },
+    {
+      "member_id": "MJM0",
+      "name": "Mathew Muratore",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 40.737
+    },
+    {
+      "member_id": "JMM1",
+      "name": "James Murphy",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 12.389
+    },
+    {
+      "member_id": "BWM1",
+      "name": "Brian Murray",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 28.884
+    },
+    {
+      "member_id": "TTN1",
+      "name": "Tram Nguyen",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 20.266
+    },
+    {
+      "member_id": "JJO1",
+      "name": "James O'Day",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 27292,
+      "total": 141887,
+      "distance_miles": 36.819
+    },
+    {
+      "member_id": "NJO1",
+      "name": "Norman Orrall",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 34.562
+    },
+    {
+      "member_id": "SCO1",
+      "name": "Steven Owens",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 4.246
+    },
+    {
+      "member_id": "JAP0",
+      "name": "Jerald Parisella",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 18.372
+    },
+    {
+      "member_id": "FEP1",
+      "name": "Francisco Paulino",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 25.0
+    },
+    {
+      "member_id": "KWP1",
+      "name": "Kelly Pease",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 86.598
+    },
+    {
+      "member_id": "AHP0",
+      "name": "Alice Hanlon Peisch",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 47761,
+      "travel_9c": 20469,
+      "total": 141887,
+      "distance_miles": 12.169
+    },
+    {
+      "member_id": "ERP1",
+      "name": "Edward Philips",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 18.739
+    },
+    {
+      "member_id": "S_P0",
+      "name": "Smitty Pignatelli",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 110.165
+    },
+    {
+      "member_id": "AJP0",
+      "name": "Angelo Puppolo",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 70.022
+    },
+    {
+      "member_id": "APR0",
+      "name": "Adrianne Pusateri Ramos",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 27.866
+    },
+    {
+      "member_id": "O_R1",
+      "name": "Orlando Ramos",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 77.463
+    },
+    {
+      "member_id": "EAR1",
+      "name": "Estela Reyes",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 25.786
+    },
+    {
+      "member_id": "DAR0",
+      "name": "David Allen Robertson",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 15.419
+    },
+    {
+      "member_id": "DMR1",
+      "name": "David Rogers",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 5.979
+    },
+    {
+      "member_id": "JHR1",
+      "name": "John Rogers",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 15.045
+    },
+    {
+      "member_id": "JNR1",
+      "name": "Jeffrey Roy",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 24.723
+    },
+    {
+      "member_id": "djr1",
+      "name": "Daniel Ryan",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 1.006
+    },
+    {
+      "member_id": "L_S1",
+      "name": "Lindsay Sabadosa",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 27292,
+      "total": 108045,
+      "distance_miles": 91.451
+    },
+    {
+      "member_id": "ALS1",
+      "name": "Aaron Saunders",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 67.141
+    },
+    {
+      "member_id": "AJS1",
+      "name": "Adam Scanlon",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 29.334
+    },
+    {
+      "member_id": "MRS1",
+      "name": "Margaret Scarsdale",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 37.982
+    },
+    {
+      "member_id": "PAS0",
+      "name": "Paul Schmid",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 49.388
+    },
+    {
+      "member_id": "DAS1",
+      "name": "Danillo Sena",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 30.572
+    },
+    {
+      "member_id": "D_S1",
+      "name": "Dawne Shand",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 33.249
+    },
+    {
+      "member_id": "A_S1",
+      "name": "Alan Silvia",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 46.725
+    },
+    {
+      "member_id": "TMS2",
+      "name": "Todd Smola",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 27292,
+      "total": 141887,
+      "distance_miles": 62.077
+    },
+    {
+      "member_id": "MJS3",
+      "name": "Michael Soter",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 33.937
+    },
+    {
+      "member_id": "PSS1",
+      "name": "Priscila Sousa",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 20.017
+    },
+    {
+      "member_id": "TMS1",
+      "name": "Thomas Stanley",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 9.542
+    },
+    {
+      "member_id": "WMS0",
+      "name": "William Straus",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 47.641
+    },
+    {
+      "member_id": "AMS2",
+      "name": "Alyson Sullivan-Almeida",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 20.609
+    },
+    {
+      "member_id": "JRT0",
+      "name": "Jeffrey Rosario Turco",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 4.651
+    },
+    {
+      "member_id": "C_T1",
+      "name": "Chynah Tyler",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 2.567
+    },
+    {
+      "member_id": "S_G2",
+      "name": "Steven Ultrino",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 4.868
+    },
+    {
+      "member_id": "E_U1",
+      "name": "Erika Uyterhoeven",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 3.176
+    },
+    {
+      "member_id": "AXV1",
+      "name": "Andres Vargas",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 29.321
+    },
+    {
+      "member_id": "MSV1",
+      "name": "Marcus Vaughn",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 22.528
+    },
+    {
+      "member_id": "DTV1",
+      "name": "David Vieira",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 57.451
+    },
+    {
+      "member_id": "T_V1",
+      "name": "Tommy Vitolo",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 20469,
+      "total": 101222,
+      "distance_miles": 3.399
+    },
+    {
+      "member_id": "TJW1",
+      "name": "Thomas Walsh",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 40938,
+      "travel_9c": 20469,
+      "total": 135064,
+      "distance_miles": 12.966
+    },
+    {
+      "member_id": "SLG1",
+      "name": "Susannah Whipps",
+      "chamber": "house",
+      "party": "Other",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 63.753
+    },
+    {
+      "member_id": "BLW1",
+      "name": "Bud Williams",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 27292,
+      "total": 121418,
+      "distance_miles": 78.573
+    },
+    {
+      "member_id": "DHW1",
+      "name": "Donald Wong",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 20469,
+      "travel_9c": 20469,
+      "total": 114595,
+      "distance_miles": 8.929
+    },
+    {
+      "member_id": "CJW1",
+      "name": "Christopher Worrell",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 20469,
+      "total": 94126,
+      "distance_miles": 3.392
+    },
+    {
+      "member_id": "SGX0",
+      "name": "Steve George Xiarhos",
+      "chamber": "house",
+      "party": "R",
+      "base_salary": 73657,
+      "stipends_9b": 0,
+      "travel_9c": 27292,
+      "total": 100949,
+      "distance_miles": 54.984
+    },
+    {
+      "member_id": "JDZ1",
+      "name": "Jonathan Zlotnik",
+      "chamber": "house",
+      "party": "D",
+      "base_salary": 73657,
+      "stipends_9b": 7096,
+      "travel_9c": 27292,
+      "total": 108045,
+      "distance_miles": 51.662
+    }
+  ],
+  "summary_statistics": {
+    "session_id": "2023-2024",
+    "total_members": 198,
+    "total_compensation": 23664138,
+    "average_compensation": 119515.84848484848,
+    "median_compensation": 114595.0,
+    "by_chamber": {
+      "house": {
+        "count": 158,
+        "total_compensation": 17689263,
+        "average_compensation": 111957.36075949368,
+        "median_compensation": 101222.0
+      },
+      "senate": {
+        "count": 40,
+        "total_compensation": 5974875,
+        "average_compensation": 149371.875,
+        "median_compensation": 142160.0
+      }
+    },
+    "by_party": {
+      "D": {
+        "count": 168,
+        "total_compensation": 20055713,
+        "average_compensation": 119379.24404761905
+      },
+      "Other": {
+        "count": 1,
+        "total_compensation": 100949,
+        "average_compensation": 100949.0
+      },
+      "R": {
+        "count": 29,
+        "total_compensation": 3507476,
+        "average_compensation": 120947.44827586207
+      }
+    },
+    "stipend_distribution": {
+      "0_stipends": 61,
+      "1_or_more_stipends": 137
+    },
+    "top_earners": [
+      {
+        "rank": 1,
+        "member_id": "KES0",
+        "name": "Karen Spilka",
+        "chamber": "senate",
+        "total": 203294
+      },
+      {
+        "rank": 2,
+        "member_id": "R_M1",
+        "name": "Ronald Mariano",
+        "chamber": "house",
+        "total": 203294
+      },
+      {
+        "rank": 3,
+        "member_id": "MJR0",
+        "name": "Michael Rodrigues",
+        "chamber": "senate",
+        "total": 196744
+      },
+      {
+        "rank": 4,
+        "member_id": "CSC0",
+        "name": "Cynthia Creem",
+        "chamber": "senate",
+        "total": 183098
+      },
+      {
+        "rank": 5,
+        "member_id": "MJB0",
+        "name": "Michael Barrett",
+        "chamber": "senate",
+        "total": 182825
+      },
+      {
+        "rank": 6,
+        "member_id": "WNB0",
+        "name": "William Brownsberger",
+        "chamber": "senate",
+        "total": 182825
+      },
+      {
+        "rank": 7,
+        "member_id": "SND0",
+        "name": "Sal DiDomenico",
+        "chamber": "senate",
+        "total": 182825
+      },
+      {
+        "rank": 8,
+        "member_id": "JBL0",
+        "name": "Joan Lovely",
+        "chamber": "senate",
+        "total": 182825
+      },
+      {
+        "rank": 9,
+        "member_id": "PMO",
+        "name": "Patrick O'Connor",
+        "chamber": "senate",
+        "total": 182825
+      },
+      {
+        "rank": 10,
+        "member_id": "AMM1",
+        "name": "Aaron Michlewitz",
+        "chamber": "house",
+        "total": 182825
+      }
+    ]
+  },
+  "validation_summary": {
+    "catalog_errors": 0,
+    "catalog_warnings": 1,
+    "session_errors": 0,
+    "session_warnings": 35,
+    "distance_errors": 0,
+    "distance_warnings": 13,
+    "all_issues": [
+      {
+        "level": "WARNING",
+        "code": "DUPLICATE_ROLE_TITLE",
+        "message": "Title 'Ranking Minority Member, Joint Committee on Health Care Financing' used for multiple role codes ['SENATE_HEALTH_CARE_FINANCING_RM', 'HOUSE_HEALTH_CARE_FINANCING_RM']",
+        "context": {
+          "title": "Ranking Minority Member, Joint Committee on Health Care Financing",
+          "role_codes": [
+            "SENATE_HEALTH_CARE_FINANCING_RM",
+            "HOUSE_HEALTH_CARE_FINANCING_RM"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Michael Brady has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "MDB0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "William Brownsberger has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "WNB0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "SENATE_PRESIDENT_PRO_TEMPORE"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Cynthia Creem has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "CSC0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "SENATE_MAJORITY_FLOOR_LEADER"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MULTIPLE_CHAIR_ROLES_RAW",
+        "message": "Brendan Crighton has 2 chair roles in raw data; 9B(f) only allows one paid chair, so one or more may be discarded.",
+        "context": {
+          "member_id": "BPC0",
+          "session_id": "2023-2024",
+          "chair_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "SENATE_TRANSPORTATION_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Brendan Crighton has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "BPC0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "SENATE_TRANSPORTATION_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Julian Cyr has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "JAC0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "SENATE_ASSISTANT_MAJORITY_WHIP"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Sal DiDomenico has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "SND0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "SENATE_BILLS_THIRD_READING_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "SENATE_MAJORITY_ASSISTANT_FLOOR_LEADER"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Peter Durant lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "PJD0",
+          "district": "Worcester and Hampshire",
+          "distance": 49.38
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Ryan Fattman lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "RCF0",
+          "district": "Worcester and Hampden",
+          "distance": 48.004
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Cindy Friedman has 4 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "CFF0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "SENATE_HEALTH_CARE_FINANCING_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "SENATE_WAYS_MEANS_VICE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Adam Gomez has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "A_G1",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MULTIPLE_CHAIR_ROLES_RAW",
+        "message": "Jason Lewis has 2 chair roles in raw data; 9B(f) only allows one paid chair, so one or more may be discarded.",
+        "context": {
+          "member_id": "jml0",
+          "session_id": "2023-2024",
+          "chair_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "SENATE_EDUCATION_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Jason Lewis has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "jml0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "SENATE_EDUCATION_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MULTIPLE_CHAIR_ROLES_RAW",
+        "message": "Joan Lovely has 2 chair roles in raw data; 9B(f) only allows one paid chair, so one or more may be discarded.",
+        "context": {
+          "member_id": "JBL0",
+          "session_id": "2023-2024",
+          "chair_role_codes": [
+            "SENATE_RULES_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Joan Lovely has 4 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "JBL0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "SENATE_RULES_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "SENATE_MAJORITY_ASSISTANT_FLOOR_LEADER"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Paul Mark has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "PWM0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MULTIPLE_CHAIR_ROLES_RAW",
+        "message": "Mark Montigny has 2 chair roles in raw data; 9B(f) only allows one paid chair, so one or more may be discarded.",
+        "context": {
+          "member_id": "MCM0",
+          "session_id": "2023-2024",
+          "chair_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "SENATE_STEERING_POLICY_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Mark Montigny lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "MCM0",
+          "district": "Second Bristol and Plymouth",
+          "distance": 50.242
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Jacob Oliveira has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "JRO0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MULTIPLE_CHAIR_ROLES_RAW",
+        "message": "Marc Pacheco has 2 chair roles in raw data; 9B(f) only allows one paid chair, so one or more may be discarded.",
+        "context": {
+          "member_id": "MRP0",
+          "session_id": "2023-2024",
+          "chair_role_codes": [
+            "SENATE_POST_AUDIT_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Marc Pacheco has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "MRP0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "SENATE_POST_AUDIT_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Rebecca Rausch has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "RLR0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Michael Rodrigues lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "MJR0",
+          "district": "First Bristol and Plymouth",
+          "distance": 46.137
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MORE_THAN_TWO_STIPEND_ROLES_RAW",
+        "message": "Michael Rush has 3 stipend-bearing roles; 9B(f) only allows two paid positions by default.",
+        "context": {
+          "member_id": "MFR0",
+          "session_id": "2023-2024",
+          "stipend_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
+            "SENATE_MAJORITY_WHIP"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MULTIPLE_CHAIR_ROLES_RAW",
+        "message": "John Velis has 2 chair roles in raw data; 9B(f) only allows one paid chair, so one or more may be discarded.",
+        "context": {
+          "member_id": "JCV0",
+          "session_id": "2023-2024",
+          "chair_role_codes": [
+            "GENERIC_OTHER_COMMITTEE_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Antonio F.D. Cabral lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "AFC0",
+          "district": "13th Bristol",
+          "distance": 50.947
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "MULTIPLE_CHAIR_ROLES_RAW",
+        "message": "William Galvin has 2 chair roles in raw data; 9B(f) only allows one paid chair, so one or more may be discarded.",
+        "context": {
+          "member_id": "WCG1",
+          "session_id": "2023-2024",
+          "chair_role_codes": [
+            "HOUSE_RULES_CHAIR",
+            "GENERIC_OTHER_COMMITTEE_CHAIR"
+          ]
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Christopher Hendricks lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "C_H1",
+          "district": "11th Bristol",
+          "distance": 49.22
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Christopher Markey lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "CMM1",
+          "district": "9th Bristol",
+          "distance": 50.844
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "John Marsi lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "JJM1",
+          "district": "6th Worcester",
+          "distance": 50.575
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Paul Schmid lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "PAS0",
+          "district": "8th Bristol",
+          "distance": 49.388
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Alan Silvia lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "A_S1",
+          "district": "7th Bristol",
+          "distance": 46.725
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "William Straus lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "WMS0",
+          "district": "10th Bristol",
+          "distance": 47.641
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Steve George Xiarhos lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "SGX0",
+          "district": "5th Barnstable",
+          "distance": 54.984
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Jonathan Zlotnik lives within +/- 5 miles of the 50-mile state house travel threshold.",
+        "context": {
+          "member": "JDZ1",
+          "district": "2nd Worcester",
+          "distance": 51.662
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Peter Durant lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "PJD0",
+          "district": "Worcester and Hampshire",
+          "distance": 49.38
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Ryan Fattman lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "RCF0",
+          "district": "Worcester and Hampden",
+          "distance": 48.004
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Mark Montigny lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "MCM0",
+          "district": "Second Bristol and Plymouth",
+          "distance": 50.242
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Michael Rodrigues lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "MJR0",
+          "district": "First Bristol and Plymouth",
+          "distance": 46.137
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Antonio F.D. Cabral lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "AFC0",
+          "district": "13th Bristol",
+          "distance": 50.947
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Christopher Hendricks lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "C_H1",
+          "district": "11th Bristol",
+          "distance": 49.22
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Christopher Markey lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "CMM1",
+          "district": "9th Bristol",
+          "distance": 50.844
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member John Marsi lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "JJM1",
+          "district": "6th Worcester",
+          "distance": 50.575
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Paul Schmid lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "PAS0",
+          "district": "8th Bristol",
+          "distance": 49.388
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Alan Silvia lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "A_S1",
+          "district": "7th Bristol",
+          "distance": 46.725
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member William Straus lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "WMS0",
+          "district": "10th Bristol",
+          "distance": 47.641
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Steve George Xiarhos lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "SGX0",
+          "district": "5th Barnstable",
+          "distance": 54.984
+        }
+      },
+      {
+        "level": "WARNING",
+        "code": "PROXIMITY_TO_STATE_HOUSE",
+        "message": "Member Jonathan Zlotnik lives within +/- 5 miles of the state house; their distance stipend may need manual review.",
+        "context": {
+          "member": "JDZ1",
+          "district": "2nd Worcester",
+          "distance": 51.662
+        }
+      }
+    ]
+  }
+}

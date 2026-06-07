@@ -51,7 +51,10 @@ def _extract_provenance(sources: frozenset) -> list[dict]:
 
 
 def generate_member_profile(
-    member: Member, session: Session, session_id: str
+    member: Member,
+    session: Session,
+    session_id: str,
+    stipend_rejections: dict[str, dict[str, str]] | None = None,
 ) -> MemberProfile:
     """Generate a complete member profile with full provenance"""
     comp_result = total_comp_for_member(member, session)
@@ -127,7 +130,7 @@ def generate_member_profile(
                 "adjustment_factor": travel_adj.factor,
             }
         components.append(comp_dict)
-    issues = _validate_member_raw_roles(member, session_id)
+    issues = _validate_member_raw_roles(member, session_id, stipend_rejections or {})
     validation_issues = [
         {
             "level": str(issue.level),

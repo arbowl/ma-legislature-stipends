@@ -73,6 +73,7 @@ def test_multiple_chair_warning():
         session=session,
         members={m.member_id: m},
         role_assignments=m.roles[:],
+        stipend_rejections={},
     )
     issues = validate_session_data(loaded)
     assert any(i.code == "MULTIPLE_CHAIR_ROLES_RAW" for i in issues)

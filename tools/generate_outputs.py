@@ -24,7 +24,9 @@ def generate_all_outputs(
     print(f"\nGenerating outputs for {len(loaded.members)} members...")
     print("\n1. Generating member profiles...")
     for i, member in enumerate(loaded.members.values(), 1):
-        profile = generate_member_profile(member, session, session_id)
+        profile = generate_member_profile(
+            member, session, session_id, loaded.stipend_rejections
+        )
         output_path = profiles_dir / f"{member.member_id}.json"
         write_json(profile.to_dict(), output_path)
         if verbose or i % 20 == 0:

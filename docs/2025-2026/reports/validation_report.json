@@ -2,7 +2,7 @@
   "catalog_errors": 0,
   "catalog_warnings": 1,
   "session_errors": 0,
-  "session_warnings": 46,
+  "session_warnings": 47,
   "distance_errors": 0,
   "distance_warnings": 13,
   "all_issues": [
@@ -169,6 +169,16 @@
           "GENERIC_OTHER_COMMITTEE_VICE_CHAIR",
           "SENATE_MAJORITY_ASSISTANT_FLOOR_LEADER"
         ]
+      }
+    },
+    {
+      "level": "WARNING",
+      "code": "STIPEND_REJECTED",
+      "message": "Senate Ranking Minority roles compensated at discretion of the Minority Leader.",
+      "context": {
+        "member_id": "KAD0",
+        "session_id": "2025-2026",
+        "source": ""
       }
     },
     {
@@ -414,7 +424,7 @@
     {
       "level": "WARNING",
       "code": "STIPEND_REJECTED",
-      "message": "Patrick O'Connor is eligible for a stipend-bearing role that they voluntarily declined.",
+      "message": "Senate Ranking Minority roles compensated at discretion of the Minority Leader.",
       "context": {
         "member_id": "PMO",
         "session_id": "2025-2026",

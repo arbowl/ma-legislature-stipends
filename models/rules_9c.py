@@ -102,7 +102,7 @@ def travel_9c_for_member(member: Member, session: Session) -> TravelAllowance:
         ) + f" -> ${amount.value}"
     adjustment = load_travel_adjustment(session.id)
     if adjustment.factor > 1.0:
-        amount = ap_scale(amount, adjustment.factor)
+        amount = ap_scale(amount, adjustment.factor, source=adjustment.source)
     return TravelAllowance(
         member_id=member.member_id,
         session_id=session.id,

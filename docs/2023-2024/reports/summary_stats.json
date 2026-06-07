@@ -1,0 +1,114 @@
+{
+  "session_id": "2023-2024",
+  "total_members": 198,
+  "total_compensation": 23664138,
+  "average_compensation": 119515.84848484848,
+  "median_compensation": 114595.0,
+  "by_chamber": {
+    "house": {
+      "count": 158,
+      "total_compensation": 17689263,
+      "average_compensation": 111957.36075949368,
+      "median_compensation": 101222.0
+    },
+    "senate": {
+      "count": 40,
+      "total_compensation": 5974875,
+      "average_compensation": 149371.875,
+      "median_compensation": 142160.0
+    }
+  },
+  "by_party": {
+    "D": {
+      "count": 168,
+      "total_compensation": 20055713,
+      "average_compensation": 119379.24404761905
+    },
+    "Other": {
+      "count": 1,
+      "total_compensation": 100949,
+      "average_compensation": 100949.0
+    },
+    "R": {
+      "count": 29,
+      "total_compensation": 3507476,
+      "average_compensation": 120947.44827586207
+    }
+  },
+  "stipend_distribution": {
+    "0_stipends": 61,
+    "1_or_more_stipends": 137
+  },
+  "top_earners": [
+    {
+      "rank": 1,
+      "member_id": "KES0",
+      "name": "Karen Spilka",
+      "chamber": "senate",
+      "total": 203294
+    },
+    {
+      "rank": 2,
+      "member_id": "R_M1",
+      "name": "Ronald Mariano",
+      "chamber": "house",
+      "total": 203294
+    },
+    {
+      "rank": 3,
+      "member_id": "MJR0",
+      "name": "Michael Rodrigues",
+      "chamber": "senate",
+      "total": 196744
+    },
+    {
+      "rank": 4,
+      "member_id": "CSC0",
+      "name": "Cynthia Creem",
+      "chamber": "senate",
+      "total": 183098
+    },
+    {
+      "rank": 5,
+      "member_id": "MJB0",
+      "name": "Michael Barrett",
+      "chamber": "senate",
+      "total": 182825
+    },
+    {
+      "rank": 6,
+      "member_id": "WNB0",
+      "name": "William Brownsberger",
+      "chamber": "senate",
+      "total": 182825
+    },
+    {
+      "rank": 7,
+      "member_id": "SND0",
+      "name": "Sal DiDomenico",
+      "chamber": "senate",
+      "total": 182825
+    },
+    {
+      "rank": 8,
+      "member_id": "JBL0",
+      "name": "Joan Lovely",
+      "chamber": "senate",
+      "total": 182825
+    },
+    {
+      "rank": 9,
+      "member_id": "PMO",
+      "name": "Patrick O'Connor",
+      "chamber": "senate",
+      "total": 182825
+    },
+    {
+      "rank": 10,
+      "member_id": "AMM1",
+      "name": "Aaron Michlewitz",
+      "chamber": "house",
+      "total": 182825
+    }
+  ]
+}

@@ -24,6 +24,7 @@ class LoadedSession:
     session: Session
     members: dict[str, Member]
     role_assignments: list[RoleAssignment]
+    stipend_rejections: dict[str, dict[str, str]]
 
 
 def _parse_chamber(value: str) -> Chamber:
@@ -48,7 +49,7 @@ def _parse_party(value: Optional[str]) -> Party:
             return Party.DEMOCRAT
         case "r":
             return Party.REPUBLICAN
-        case "other" | "o":
+        case "other" | "o" | "unenrolled":
             return Party.OTHER
         case _:
             raise ValueError(f"Unknown party value: {value}")
@@ -113,6 +114,15 @@ def load_session(root: Path, session_id: str) -> LoadedSession:
         if member is None:
             raise ValueError(f"RoleAssignment for unknown member_id {ra.member_id}")
         member.roles.append(ra)
+    stipend_rejections: dict[str, dict[str, str]] = {}
+    rejections_path = session_dir / "stipend_rejections.json"
+    if rejections_path.exists():
+        with rejections_path.open() as f:
+            raw_rejections: dict[str, Any] = json.load(f)
+        stipend_rejections = {
+            mid: {"reason": entry["reason"], "source": entry["source"]}
+            for mid, entry in raw_rejections.items()
+        }
     start_year, end_year = _parse_session_years(session_id)
     session = Session(
         id=session_id,
@@ -124,4 +134,5 @@ def load_session(root: Path, session_id: str) -> LoadedSession:
         session=session,
         members=members,
         role_assignments=role_assignments,
+        stipend_rejections=stipend_rejections,
     )

@@ -11,7 +11,9 @@ from data.session_loader import LoadedSession, load_session
 from models.core import CommitteeRoleType, Member
 
 
-def _validate_member_raw_roles(member: Member, session_id: str) -> list[AuditIssue]:
+def _validate_member_raw_roles(
+    member: Member, session_id: str, stipend_rejections: dict[str, dict[str, str]]
+) -> list[AuditIssue]:
     """Check per-member invariants on the raw role data"""
     issues: list[AuditIssue] = []
     role_defs: list[RoleDefinition] = []
@@ -69,17 +71,15 @@ def _validate_member_raw_roles(member: Member, session_id: str) -> list[AuditIss
                 distance=member.distance_miles_from_state_house,
             )
         )
-    if session_id == "2025-2026" and member.member_id == "PMO":
+    if member.member_id in stipend_rejections:
+        rejection = stipend_rejections[member.member_id]
         issues.append(
             AuditIssue.warning(
                 code="STIPEND_REJECTED",
-                message=(
-                    f"{member.name} is eligible for a stipend-bearing role "
-                    "that they voluntarily declined."
-                ),
+                message=rejection["reason"],
                 member_id=member.member_id,
                 session_id=session_id,
-                source="https://www.oconnorforsenate.com/economy",
+                source=rejection["source"],
             )
         )
     return issues
@@ -133,7 +133,11 @@ def validate_session_data(loaded: LoadedSession) -> list[AuditIssue]:
     if any(str(i.level) == "ERROR" and i.code == "UNKNOWN_ROLE_CODE" for i in issues):
         return issues
     for member in loaded.members.values():
-        issues.extend(_validate_member_raw_roles(member, loaded.session.id))
+        issues.extend(
+            _validate_member_raw_roles(
+                member, loaded.session.id, loaded.stipend_rejections
+            )
+        )
     return issues
 
 

@@ -1,0 +1,26 @@
+{
+  "session_id": "2023-2024",
+  "base_amount": 73657,
+  "aggregate_change_factor": 1.1776,
+  "components": [
+    {
+      "label": "2019 pay raise",
+      "percent": 5.93,
+      "factor": 1.0593,
+      "source_url": "https://www.cbsnews.com/boston/news/massachusetts-lawmakers-governor-charlie-baker-pay-raises/"
+    },
+    {
+      "label": "2021 pay raise",
+      "percent": 6.46,
+      "factor": 1.0646,
+      "source_url": "https://www.heraldnews.com/story/news/state/2021/01/02/massachusetts-lawmakers-eligible-6-46-percent-pay-raise-2021-baker-state-representatives-senators/4111890001/"
+    },
+    {
+      "label": "2023 pay raise",
+      "percent": 4.42,
+      "factor": 1.0442,
+      "source_url": "https://franklinobserver.town.news/g/franklin-town-ma/n/137414/healey-other-state-officers-line-20-raises"
+    }
+  ],
+  "note": "Excludes 2025 raise (factor 1.1139); back-calculated as 82046 / 1.1139 = 73657. Aggregate factor and components built manually from news reports."
+}
