@@ -34,7 +34,11 @@ def _strip_suffixes(parts: list[str]) -> list[str]:
 def _strip_middle_initials(name: str) -> str:
     """Remove tokens like 'J.' (single letter + period) for name matching."""
     parts = name.split()
-    return " ".join(p for p in parts if not (len(p) == 2 and p.endswith("."))).lower().strip()
+    return (
+        " ".join(p for p in parts if not (len(p) == 2 and p.endswith(".")))
+        .lower()
+        .strip()
+    )
 
 
 def _first_last(name: str) -> str:
@@ -80,6 +84,7 @@ def _generate_member_id(name: str, existing_ids: set[str]) -> str:
 # Committee catalog lookup
 # ---------------------------------------------------------------------------
 
+
 def _build_committee_name_index() -> dict[str, str]:
     """Return {lowercase_committee_name: external_id} from the catalog."""
     from config.committee_catalog import _COMMITTEES  # type: ignore[attr-defined]
@@ -94,6 +99,7 @@ def _build_committee_name_index() -> dict[str, str]:
 # ---------------------------------------------------------------------------
 # Core conversion
 # ---------------------------------------------------------------------------
+
 
 def convert(
     input_path: Path,
@@ -118,9 +124,11 @@ def convert(
     # --- pass 1: resolve or generate member_ids ---
     members_raw: list[dict] = []
     members_session: list[dict] = []
-    name_to_id: dict[str, str] = {}       # raw_name → member_id
+    name_to_id: dict[str, str] = {}  # raw_name → member_id
     norm_name_to_id: dict[str, str] = {}  # _strip_middle_initials(raw_name) → member_id
-    first_last_to_id: dict[str, str] = {}  # "firstname lastname" → member_id (broadest fallback)
+    first_last_to_id: dict[str, str] = (
+        {}
+    )  # "firstname lastname" → member_id (broadest fallback)
     generated_ids: list[str] = []
 
     for member in source["members"]:
@@ -143,21 +151,25 @@ def convert(
         party = member.get("party", "")
         display = _display_name(raw_name)
 
-        members_raw.append({
-            "member_id": member_id,
-            "name": display,
-            "chamber": chamber,
-            "raw_district": district,
-            "party": party,
-            "profile_url": f"https://malegislature.gov/Legislators/Profile/{member_id}",
-        })
-        members_session.append({
-            "member_id": member_id,
-            "name": display,
-            "chamber": chamber,
-            "district": district,
-            "party": party,
-        })
+        members_raw.append(
+            {
+                "member_id": member_id,
+                "name": display,
+                "chamber": chamber,
+                "raw_district": district,
+                "party": party,
+                "profile_url": f"https://malegislature.gov/Legislators/Profile/{member_id}",
+            }
+        )
+        members_session.append(
+            {
+                "member_id": member_id,
+                "name": display,
+                "chamber": chamber,
+                "district": district,
+                "party": party,
+            }
+        )
 
     # --- pass 2: leadership_raw ---
     leadership_raw: list[dict] = []
@@ -187,29 +199,35 @@ def convert(
                 display = _display_name(raw_name)
                 district = entry.get("district", "")
                 party = entry.get("party", "")
-                members_raw.append({
-                    "member_id": member_id,
-                    "name": display,
-                    "chamber": chamber,
-                    "raw_district": district,
-                    "party": party,
-                    "profile_url": f"https://malegislature.gov/Legislators/Profile/{member_id}",
-                })
-                members_session.append({
-                    "member_id": member_id,
-                    "name": display,
-                    "chamber": chamber,
-                    "district": district,
-                    "party": party,
-                })
+                members_raw.append(
+                    {
+                        "member_id": member_id,
+                        "name": display,
+                        "chamber": chamber,
+                        "raw_district": district,
+                        "party": party,
+                        "profile_url": f"https://malegislature.gov/Legislators/Profile/{member_id}",
+                    }
+                )
+                members_session.append(
+                    {
+                        "member_id": member_id,
+                        "name": display,
+                        "chamber": chamber,
+                        "district": district,
+                        "party": party,
+                    }
+                )
             district = entry.get("district", "")
             party = entry.get("party", "")
-            leadership_raw.append({
-                "member_id": member_id,
-                "chamber": chamber,
-                "raw_title": entry["role"],
-                "raw_district_party": f"{district} ({party})" if district else "",
-            })
+            leadership_raw.append(
+                {
+                    "member_id": member_id,
+                    "chamber": chamber,
+                    "raw_title": entry["role"],
+                    "raw_district_party": f"{district} ({party})" if district else "",
+                }
+            )
 
     _add_leadership(source.get("senate_leadership", []), "senate")
     _add_leadership(source.get("house_leadership", []), "house")
@@ -230,13 +248,15 @@ def convert(
             if ext_id is None:
                 skipped_committees.add(committee_name)
                 continue
-            committee_roles_raw.append({
-                "member_id": member_id,
-                "session_id": "193rd",
-                "committee_external_id": ext_id,
-                "committee_name": committee_name,
-                "raw_role_label": raw_role,
-            })
+            committee_roles_raw.append(
+                {
+                    "member_id": member_id,
+                    "session_id": "193rd",
+                    "committee_external_id": ext_id,
+                    "committee_name": committee_name,
+                    "raw_role_label": raw_role,
+                }
+            )
 
     # --- write outputs ---
     raw_out_dir.mkdir(parents=True, exist_ok=True)
@@ -252,22 +272,34 @@ def convert(
         json.dumps(committee_roles_raw, indent=2), encoding="utf-8"
     )
     (sessions_out_dir / "members.json").write_text(
-        json.dumps({"session_id": session_id, "members": members_session}, indent=2, sort_keys=True),
+        json.dumps(
+            {"session_id": session_id, "members": members_session},
+            indent=2,
+            sort_keys=True,
+        ),
         encoding="utf-8",
     )
 
     print(f"Wrote {len(members_raw)} members to members_raw.json")
     print(f"Wrote {len(leadership_raw)} leadership entries to leadership_raw.json")
-    print(f"Wrote {len(committee_roles_raw)} committee role entries to committee_roles_raw.json")
+    print(
+        f"Wrote {len(committee_roles_raw)} committee role entries to committee_roles_raw.json"
+    )
     print(f"Wrote {len(members_session)} members to sessions/{session_id}/members.json")
 
     if generated_ids:
-        print(f"\nWARNING: {len(generated_ids)} members not found in 2025-2026 — generated new IDs:")
+        print(
+            f"\nWARNING: {len(generated_ids)} members not found in 2025-2026 — generated new IDs:"
+        )
         print("\n".join(generated_ids))
-        print("Verify these IDs against malegislature.gov before treating results as authoritative.")
+        print(
+            "Verify these IDs against malegislature.gov before treating results as authoritative."
+        )
 
     if skipped_committees:
-        print(f"\nSkipped {len(skipped_committees)} committee names not in catalog (no stipend):")
+        print(
+            f"\nSkipped {len(skipped_committees)} committee names not in catalog (no stipend):"
+        )
         for name in sorted(skipped_committees):
             print(f"  {name}")
 
