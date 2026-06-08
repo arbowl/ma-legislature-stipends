@@ -5,3 +5,4 @@ venv/
 tools/output/
 CLAUDE.md
 .claude/
+reports/
